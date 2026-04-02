@@ -1,6 +1,6 @@
 import streamlit as st
 from services.pdf_service import extract_text
-from services.gemini_service import analyze_resume
+from services.ai_service import analyze_resume 
 from utils.prompt_builder import build_prompt
 from components.ui_components import (
     show_header,
@@ -31,3 +31,5 @@ if uploaded_file:
             prompt = build_prompt(resume_text, job_desc)
             result = analyze_resume(prompt)
             show_result(result)
+
+
